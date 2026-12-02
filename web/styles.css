@@ -633,6 +633,19 @@ body[data-theme="dark"] .featured-practice-card {
   border-color: rgba(185, 166, 219, 0.7);
 }
 
+.featured-info-card {
+  border-radius: 22px;
+  padding: 16px;
+  border: 2px solid var(--indigo);
+  background: linear-gradient(135deg, #EDE6FA 0%, #FFFFFF 55%, #E7DDF6 100%);
+  box-shadow: var(--shadow-md);
+}
+
+body[data-theme="dark"] .featured-info-card {
+  background: linear-gradient(135deg, #331B73 0%, #1F114A 100%);
+  border-color: rgba(185, 166, 219, 0.7);
+}
+
 .mode-grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
