@@ -1916,14 +1916,14 @@
 
     return `
       ${ESSAY_NOTICE ? `
-        <div class="card" style="background:linear-gradient(135deg, rgba(46,20,112,0.06), rgba(217,139,0,0.08));border-color:rgba(46,20,112,0.22);display:flex;flex-direction:column;gap:10px;">
+        <div class="card" style="display:flex;flex-direction:column;gap:12px;">
           <div style="text-align:center;">
             <div class="h-title" style="font-size:15px;color:var(--primary);">${escapeHtml(ESSAY_NOTICE.title || '')}</div>
             <div style="font-size:12.5px;font-weight:700;color:var(--crimson);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.subtitle || '')}</div>
             ${ESSAY_NOTICE.lecturer ? `<div style="font-size:12.5px;font-weight:700;color:var(--on-surface);margin-top:4px;">${escapeHtml(ESSAY_NOTICE.lecturer)}</div>` : ''}
             ${ESSAY_NOTICE.department ? `<div style="font-size:12px;color:var(--on-surface-muted);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.department)}</div>` : ''}
           </div>
-          <div style="border-top:1px solid rgba(185,166,219,0.35);padding-top:10px;display:flex;flex-direction:column;gap:6px;">
+          <div style="padding:12px 14px;border-radius:12px;background:var(--surface-variant);display:flex;flex-direction:column;gap:6px;">
             <div style="font-weight:800;font-size:13.5px;color:var(--crimson);">${escapeHtml(ESSAY_NOTICE.noticeTitle || '')}</div>
             ${(ESSAY_NOTICE.noticeItems || []).map((line) => formatEssayBulletHtml(line)).join('')}
           </div>
@@ -3451,7 +3451,7 @@
         </div>
 
         <!-- Footer -->
-        <div class="card" style="background:linear-gradient(135deg, rgba(46,20,112,0.05), rgba(217,139,0,0.07));border-color:rgba(46,20,112,0.18);display:flex;flex-direction:column;gap:12px;">
+        <div class="card" style="display:flex;flex-direction:column;gap:12px;">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
             <span class="pill" style="background:var(--primary);color:#FFFFFF;font-size:12px;font-weight:800;padding:5px 12px;">
               Phiên bản website: 3.0.0
@@ -3461,7 +3461,7 @@
             </span>
           </div>
 
-          <div style="background:var(--surface);border:1px solid rgba(185,166,219,0.35);border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
+          <div style="background:var(--surface-variant);border:1px solid var(--outline);border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
             <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--crimson);">
               Giảng viên hướng dẫn ôn tập
             </div>
@@ -3473,7 +3473,7 @@
             </div>
           </div>
 
-          <div style="background:var(--surface);border:1px solid rgba(185,166,219,0.35);border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
+          <div style="background:var(--surface-variant);border:1px solid var(--outline);border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
             <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--primary);">
               Thiết kế web Ôn tập thi cuối kì
             </div>
