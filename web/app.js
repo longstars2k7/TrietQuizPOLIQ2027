@@ -35,9 +35,9 @@
     { id: 4, chapterId: 2, title: 'Chương II: Vật chất và Ý thức (Phần I)', shortSubtitle: 'Định nghĩa vật chất của Lênin, vận động, nguồn gốc & bản chất ý thức' },
     { id: 5, chapterId: 2, title: 'Chương II: Phép biện chứng duy vật (Phần II)', shortSubtitle: '2 nguyên lý, 3 quy luật cơ bản & 6 cặp phạm trù phép biện chứng' },
     { id: 6, chapterId: 2, title: 'Chương II: Lý luận nhận thức (Phần III)', shortSubtitle: 'Thực tiễn, các giai đoạn nhận thức & chân lý khách quan' },
-    { id: 7, chapterId: 3, title: 'CHƯƠNG 3: CHỦ NGHĨA DUY VẬT LỊCH SỬ (PHẦN I & II)', shortSubtitle: 'Hình thái KT-XH, LLSX–QHSX, CSHT–KTTT, Giai cấp & Dân tộc' },
-    { id: 8, chapterId: 3, title: 'CHƯƠNG 3: CHỦ NGHĨA DUY VẬT LỊCH SỬ (PHẦN III & IV)', shortSubtitle: 'Nhà nước, Cách mạng xã hội, Tồn tại xã hội & Ý thức xã hội' },
-    { id: 9, chapterId: 3, title: 'CHƯƠNG 3: CHỦ NGHĨA DUY VẬT LỊCH SỬ (TỔNG HỢP & PHẦN V)', shortSubtitle: 'Triết học về con người, quần chúng nhân dân & vận dụng thực tiễn VN' }
+    { id: 7, chapterId: 3, title: 'Chương III: Chủ nghĩa duy vật lịch sử (Phần I & II)', shortSubtitle: 'Hình thái KT-XH, LLSX–QHSX, CSHT–KTTT, Giai cấp & Dân tộc' },
+    { id: 8, chapterId: 3, title: 'Chương III: Chủ nghĩa duy vật lịch sử (Phần III & IV)', shortSubtitle: 'Nhà nước, Cách mạng xã hội, Tồn tại xã hội & Ý thức xã hội' },
+    { id: 9, chapterId: 3, title: 'Chương III: Chủ nghĩa duy vật lịch sử (Tổng hợp & Phần V)', shortSubtitle: 'Triết học về con người, quần chúng nhân dân & vận dụng thực tiễn VN' }
   ];
 
   function unitForQuestion(q) {
@@ -1349,7 +1349,7 @@
           <h1 class="splash-title">Triết học Mác - Lênin</h1>
           <p style="margin:0;color:var(--on-surface-muted);font-size:15px;max-width:460px;">Hỗ trợ ôn luyện thi cuối kì học phần Triết học Mác - Lênin cho sinh viên trường Đại học Hạ Long</p>
           <div class="splash-progress-track"><div class="splash-progress-fill"></div></div>
-          <div style="font-weight:700;font-size:13px;color:var(--primary);">Đang mở ứng dụng...</div>
+          <div style="font-weight:700;font-size:13px;color:var(--primary);">Đang mở website...</div>
         </div>
       </div>
     `;
@@ -1918,14 +1918,14 @@
       ${ESSAY_NOTICE ? `
         <div class="card" style="background:linear-gradient(135deg, rgba(46,20,112,0.06), rgba(217,139,0,0.08));border-color:rgba(46,20,112,0.22);display:flex;flex-direction:column;gap:10px;">
           <div style="text-align:center;">
-            <div class="h-title" style="font-size:15px;color:var(--primary);">${escapeHtml(ESSAY_NOTICE.heading)}</div>
-            <div style="font-size:12.5px;font-weight:700;color:var(--crimson);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.semester)}</div>
+            <div class="h-title" style="font-size:15px;color:var(--primary);">${escapeHtml(ESSAY_NOTICE.title || '')}</div>
+            <div style="font-size:12.5px;font-weight:700;color:var(--crimson);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.subtitle || '')}</div>
+            ${ESSAY_NOTICE.lecturer ? `<div style="font-size:12.5px;font-weight:700;color:var(--on-surface);margin-top:4px;">${escapeHtml(ESSAY_NOTICE.lecturer)}</div>` : ''}
+            ${ESSAY_NOTICE.department ? `<div style="font-size:12px;color:var(--on-surface-muted);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.department)}</div>` : ''}
           </div>
           <div style="border-top:1px solid rgba(185,166,219,0.35);padding-top:10px;display:flex;flex-direction:column;gap:6px;">
-            <div style="font-weight:800;font-size:13.5px;color:var(--crimson);">${escapeHtml(ESSAY_NOTICE.noticeTitle)}</div>
-            ${ESSAY_NOTICE.noticeLines.map((line) => `
-              <div style="font-size:13px;line-height:1.55;">${escapeHtml(line)}</div>
-            `).join('')}
+            <div style="font-weight:800;font-size:13.5px;color:var(--crimson);">${escapeHtml(ESSAY_NOTICE.noticeTitle || '')}</div>
+            ${(ESSAY_NOTICE.noticeItems || []).map((line) => formatEssayBulletHtml(line)).join('')}
           </div>
         </div>
       ` : ''}
@@ -3451,13 +3451,38 @@
         </div>
 
         <!-- Footer -->
-        <div class="card" style="text-align:center;background:var(--surface-variant);display:flex;flex-direction:column;gap:8px;align-items:center;">
-          <div style="font-weight:800;font-size:13.5px;color:var(--primary);">Phiên bản website: 3.0.0</div>
-          <div style="font-size:12.5px;line-height:1.5;">
-            <strong>Giảng viên hướng dẫn ôn tập:</strong> Vũ Thị Thanh Thanh - Giảng viên học phần Triết học Mác - Lênin, Khoa Khoa học cơ bản, Trường Đại học Hạ Long
+        <div class="card" style="background:linear-gradient(135deg, rgba(46,20,112,0.05), rgba(217,139,0,0.07));border-color:rgba(46,20,112,0.18);display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+            <span class="pill" style="background:var(--primary);color:#FFFFFF;font-size:12px;font-weight:800;padding:5px 12px;">
+              Phiên bản website: 3.0.0
+            </span>
+            <span style="font-size:12px;font-weight:700;color:var(--on-surface-muted);">
+              Trường Đại học Hạ Long
+            </span>
           </div>
-          <div style="font-size:12.5px;line-height:1.5;">
-            <strong>Thiết kế web Ôn tập thi cuối kì:</strong> Vũ Ngọc Thành Đạt, Phùng Ngọc Long - Sinh viên lớp DH11TT03A, Khoa Công nghệ thông tin, Trường Đại học Hạ Long
+
+          <div style="background:var(--surface);border:1px solid rgba(185,166,219,0.35);border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
+            <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--crimson);">
+              Giảng viên hướng dẫn ôn tập
+            </div>
+            <div style="font-size:14px;font-weight:800;color:var(--on-surface);">
+              Vũ Thị Thanh Thanh
+            </div>
+            <div style="font-size:12.5px;color:var(--on-surface-muted);line-height:1.45;">
+              Giảng viên học phần Triết học Mác - Lênin • Khoa Khoa học cơ bản, Trường Đại học Hạ Long
+            </div>
+          </div>
+
+          <div style="background:var(--surface);border:1px solid rgba(185,166,219,0.35);border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
+            <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--primary);">
+              Thiết kế web Ôn tập thi cuối kì
+            </div>
+            <div style="font-size:14px;font-weight:800;color:var(--on-surface);">
+              Vũ Ngọc Thành Đạt, Phùng Ngọc Long
+            </div>
+            <div style="font-size:12.5px;color:var(--on-surface-muted);line-height:1.45;">
+              Sinh viên lớp DH11TT03A • Khoa Công nghệ thông tin, Trường Đại học Hạ Long
+            </div>
           </div>
         </div>
       </div>
