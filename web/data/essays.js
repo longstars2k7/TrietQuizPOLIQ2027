@@ -1,234 +1,285 @@
-﻿window.TRIET_ESSAYS = [
+window.TRIET_ESSAYS_NOTICE = {
+  title: 'KHUNG HƯỚNG DẪN ÔN TẬP HỌC PHẦN TRIẾT HỌC MÁC – LÊNIN',
+  subtitle: 'Năm học 2026 – 2027 (Bám sát Giáo trình Triết học Mác – Lênin, Năm 2026)',
+  lecturer: 'Giảng viên hướng dẫn ôn tập: Vũ Thị Thanh Thanh',
+  department: 'Giảng dạy học phần Triết học Mác – Lênin – Khoa Khoa học cơ bản, Trường Đại học Hạ Long',
+  noticeTitle: '📢 THÔNG BÁO & LƯU Ý CỦA GIẢNG VIÊN DÀNH CHO SINH VIÊN:',
+  noticeItems: [
+    '**1. Về tính chất tài liệu:** Tài liệu này là khung đề cương hướng dẫn hệ thống hóa kiến thức trọng tâm do cô biên soạn nhằm giúp các em định hướng phương pháp ôn tập trước kỳ thi kết thúc học phần, không phải là đáp án mẫu hay bài giải hoàn chỉnh của đề thi.',
+    '**2. Yêu cầu ôn tập đối với sinh viên:** Để đạt kết quả cao nhất, các em cần chủ động mở giáo trình, đối chiếu, kiểm tra lại từng luận điểm và ôn tập thật kỹ nội dung chi tiết theo đúng số trang đã được hướng dẫn ở từng vấn đề; đồng thời tự lấy ví dụ minh họa và chuẩn bị phần liên hệ bản thân, ngành học sâu sắc, thuyết phục.'
+  ]
+};
+
+window.TRIET_ESSAYS = [
   {
     id: 1,
-    chapter: 'Chương II • Phần I',
-    title: 'Câu 1: Nguồn gốc, bản chất của ý thức; mối quan hệ giữa vật chất và ý thức, ý nghĩa phương pháp luận? Liên hệ',
-    summaryTag: 'Vật chất & Ý thức',
+    chapter: 'Chương 2 • Phần I (Trang 107–164)',
+    title: 'Vấn đề 1. Nguồn gốc của ý thức; Bản chất của ý thức; Mối quan hệ biện chứng giữa vật chất và ý thức, ý nghĩa phương pháp luận, liên hệ.',
+    ref: '📖 Tham chiếu Giáo trình: Chương 2, Phần I – Mục 1 (Trang 107–135), Mục 2 (Trang 135–155) và Mục 3 (Trang 155–164).',
     sections: [
       {
-        heading: '1.1. Nguồn gốc của ý thức',
+        heading: '1.1. Nguồn gốc của ý thức (Trang 135–143)',
         bullets: [
-          '**a. Nguồn gốc tự nhiên:** Bộ óc con người (khí quan vật chất của ý thức) và sự tác động của thế giới khách quan vào bộ óc người thông qua thuộc tính phản ánh (hình thức phản ánh cao nhất của thế giới vật chất).',
-          '**b. Nguồn gốc xã hội:** Lao động và ngôn ngữ (trong đó hoạt động thực tiễn, lao động sản xuất là nguồn gốc trực tiếp quyết định sự ra đời của ý thức; ngôn ngữ là “vỏ vật chất của tư duy”).',
-          '**c. Liên hệ**'
+          '**a. Nguồn gốc tự nhiên (điều kiện cần – Trang 137–139):** Gồm hai yếu tố gắn bó hữu cơ là bộ óc con người (dạng vật chất sống có tổ chức cao nhất, gồm khoảng 14–15 tỉ tế bào thần kinh, là khí quan vật chất của ý thức) và thế giới khách quan tác động vào bộ óc người thông qua thuộc tính phản ánh (từ phản ánh vật lý – hóa học ở giới vô sinh, phản ánh sinh học ở giới hữu sinh, tâm lý động vật đến hình thức phản ánh cao nhất là ý thức người).',
+          '_(Lấy ví dụ)_',
+          '**b. Nguồn gốc xã hội (điều kiện đủ, trực tiếp quyết định – Trang 140–143):** Gồm hai nhân tố cơ bản là lao động và ngôn ngữ. Thông qua lao động sử dụng công cụ tác động vào tự nhiên, bộ óc vượn người dần chuyển biến thành bộ óc người, tư duy trừu tượng hình thành. Từ nhu cầu giao tiếp trong lao động tập thể nảy sinh ngôn ngữ – “vỏ vật chất của tư duy”, công cụ khái quát hóa và truyền đạt tri thức qua các thế hệ.',
+          '_(Lấy ví dụ)_',
+          '**c. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       },
       {
-        heading: '1.2. Bản chất của ý thức',
+        heading: '1.2. Bản chất của ý thức (Trang 143–148)',
         bullets: [
-          '**a. Khái quát bản chất của ý thức:** Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người (trên cơ sở thực tiễn xã hội – lịch sử).',
-          '**b. Phân tích bản chất của ý thức:**',
-          '- Ý thức là hình ảnh chủ quan của thế giới khách quan (nội dung phản ánh là khách quan, hình thức phản ánh là chủ quan).',
-          '- Ý thức là quá trình phản ánh mang tính tự giác, tích cực và sáng tạo gắn bó chặt chẽ với thực tiễn xã hội (thống nhất 3 mặt: trao đổi thông tin hai chiều, mô hình hóa đối tượng trong tư duy và hiện thực hóa tư tưởng qua thực tiễn).',
-          '- Ý thức là một hiện tượng xã hội và mang bản chất xã hội (nảy sinh, tồn tại và phát triển gắn liền với hoạt động thực tiễn xã hội – lịch sử của con người).',
-          '**c. Liên hệ**'
+          '**a. Khái quát bản chất của ý thức (Trang 144):** Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người.',
+          '**b. Phân tích bản chất của ý thức (Trang 144–148):**',
+          '**- Ý thức là hình ảnh chủ quan của thế giới khách quan:** Ý thức không phải bản thân sự vật mà là hình ảnh tinh thần về sự vật trong óc người; nội dung phản ánh mang tính khách quan nhưng hình thức phản ánh mang tính chủ quan (phụ thuộc vào tri thức, kinh nghiệm, tâm lý, điều kiện lịch sử của từng chủ thể).',
+          '**- Ý thức là quá trình phản ánh mang tính tự giác, tích cực và sáng tạo:** Gắn bó chặt chẽ với thực tiễn xã hội, thống nhất ba mặt: (1) Trao đổi thông tin có định hướng, chọn lọc giữa chủ thể và đối tượng; (2) Mô hình hóa đối tượng trong tư duy dưới dạng hình ảnh tinh thần; (3) Chuyển hóa mô hình từ tư duy ra hiện thực khách quan thông qua hoạt động thực tiễn (sáng tạo ra “giới tự nhiên thứ hai”).',
+          '**- Ý thức là một hiện tượng xã hội và mang bản chất xã hội:** Ý thức luôn nảy sinh, tồn tại và phát triển trong các quan hệ xã hội hiện thực và hoạt động thực tiễn của con người.',
+          '_(Lấy ví dụ)_',
+          '**c. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       },
       {
-        heading: '1.3. Mối quan hệ giữa vật chất và ý thức',
+        heading: '1.3. Mối quan hệ biện chứng giữa vật chất và ý thức (Trang 116, 144, 155–164)',
         bullets: [
           '**a. Khái niệm:**',
-          '**- Vật chất:** Là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác (Định nghĩa của V.I. Lênin).',
-          '**- Ý thức:** Là hình ảnh chủ quan của thế giới khách quan, là hình thức phản ánh cao nhất riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn xã hội – lịch sử.',
-          '**b. Mối quan hệ biện chứng giữa vật chất và ý thức:**',
+          '**- Vật chất (Trang 116):** “Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác” (V.I. Lênin).',
+          '**- Ý thức (Trang 144):** Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người.',
+          '**b. Mối quan hệ biện chứng giữa vật chất và ý thức (Trang 157–163):**',
           'Vật chất và ý thức có mối quan hệ biện chứng với nhau, trong đó vật chất quyết định ý thức, còn ý thức có tính độc lập tương đối và tác động tích cực trở lại vật chất.',
-          '**- Vật chất quyết định ý thức:**',
+          '**- Vật chất quyết định ý thức (4 khía cạnh – Trang 157–161):**',
           '+ Thứ nhất, vật chất quyết định nguồn gốc của ý thức.',
           '+ Thứ hai, vật chất quyết định nội dung của ý thức.',
           '+ Thứ ba, vật chất quyết định bản chất của ý thức.',
           '+ Thứ tư, vật chất quyết định sự vận động, phát triển của ý thức.',
-          '**- Ý thức có tính độc lập tương đối và tác động trở lại vật chất (vai trò của ý thức đối với vật chất):**',
-          '+ Thứ nhất, ý thức một khi ra đời thì có “đời sống” riêng, có quy luật vận động, phát triển riêng, không lệ thuộc một cách máy móc vào vật chất (thường thay đổi chậm hơn, nhưng cũng có thể song hành hoặc vượt trước hiện thực).',
+          '_(Lấy ví dụ)_',
+          '**- Ý thức có tính độc lập tương đối và tác động trở lại vật chất (4 khía cạnh – Trang 161–162):**',
+          '+ Thứ nhất, ý thức một khi ra đời thì có “đời sống” riêng, quy luật vận động riêng, không lệ thuộc máy móc vào vật chất (thường biến đổi chậm hơn nhưng cũng có thể song hành hoặc dự báo vượt trước hiện thực).',
           '+ Thứ hai, sự tác động của ý thức đối với vật chất phải thông qua hoạt động thực tiễn của con người.',
-          '+ Thứ ba, vai trò của ý thức thể hiện ở chỗ chỉ đạo hoạt động, hành động của con người; có thể quyết định làm cho hoạt động của con người đúng hay sai, thành công hay thất bại.',
-          '+ Thứ tư, xã hội càng phát triển thì vai trò của ý thức ngày càng to lớn, nhất là trong thời đại ngày nay (thời đại thông tin, kinh tế tri thức, cách mạng khoa học và công nghệ hiện đại).',
-          '**c. Ý nghĩa phương pháp luận:** Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan (xuất phát từ thực tế khách quan, hành động theo quy luật khách quan; đồng thời phát huy tính năng động, sáng tạo của ý thức, chống bệnh chủ quan duy ý chí cũng như thái độ thụ động, ỷ lại).',
-          '**d. Liên hệ**'
+          '+ Thứ ba, ý thức chỉ đạo hoạt động của con người, quyết định hoạt động đó đúng hay sai, thành công hay thất bại.',
+          '+ Thứ tư, xã hội càng phát triển thì vai trò của ý thức ngày càng to lớn, nhất là trong thời đại thông tin, kinh tế tri thức và cách mạng khoa học – công nghệ hiện đại.',
+          '_(Lấy ví dụ)_',
+          '**c. Ý nghĩa phương pháp luận (Trang 163–164):** Quán triệt nguyên tắc tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan. Mọi chủ trương, kế hoạch phải xuất phát từ thực tế khách quan, tôn trọng quy luật khách quan, chống bệnh chủ quan duy ý chí; đồng thời phát huy tính năng động, sáng tạo của nhân tố con người, chống thái độ thụ động, bảo thủ, ỷ lại.',
+          '_(Lấy ví dụ)_',
+          '**d. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 2,
-    chapter: 'Chương II • Phần II',
-    title: 'Câu 2: Nguyên lý về mối liên hệ phổ biến, ý nghĩa phương pháp luận?',
-    summaryTag: 'Nguyên lý MLHPB',
+    chapter: 'Chương 2 • Phần II (Trang 170–177)',
+    title: 'Vấn đề 2. Nguyên lý về mối liên hệ phổ biến (Khái niệm, tính chất, ý nghĩa phương pháp luận, liên hệ).',
+    ref: '📖 Tham chiếu Giáo trình: Chương 2, Phần II – Mục 2.a (Trang 170–177).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. Khái niệm:**',
+          '**a. Khái niệm (Trang 171–173):**',
           '**- Mối liên hệ:** Là một phạm trù triết học dùng để chỉ các mối ràng buộc tương hỗ, quy định và ảnh hưởng lẫn nhau giữa các yếu tố, bộ phận trong một đối tượng hoặc giữa các đối tượng với nhau.',
-          '**- Mối liên hệ phổ biến:** Dùng để chỉ tính phổ biến của các mối liên hệ (tồn tại ở mọi sự vật, hiện tượng trong tự nhiên, xã hội và tư duy); đồng thời cũng dùng để chỉ những mối liên hệ chung nhất tồn tại ở nhiều sự vật, hiện tượng của thế giới.',
-          '**b. Tính chất của mối liên hệ phổ biến (3 tính chất):**',
-          '- Tính khách quan',
-          '- Tính phổ biến',
-          '- Tính đa dạng, phong phú',
-          '**c. Ý nghĩa phương pháp luận:**',
-          '**- Quán triệt Nguyên tắc toàn diện** (đặt đối tượng trong chỉnh thể thống nhất của tất cả các mặt, các mối liên hệ; rút ra các mặt, mối liên hệ tất yếu, bản chất; xem xét đối tượng trong mối liên hệ với đối tượng khác và môi trường xung quanh; chống quan điểm phiến diện, một chiều, thuật ngụy biện và chủ nghĩa chiết trung).',
-          '**- Kết hợp chặt chẽ với Nguyên tắc lịch sử – cụ thể** (xem xét sự vật, hiện tượng trong không gian, thời gian và điều kiện lịch sử – cụ thể xác định mà nó sinh thành, tồn tại và phát triển).',
-          '**d. Liên hệ**'
+          '**- Mối liên hệ phổ biến:** Là phạm trù dùng để chỉ tính phổ biến của các mối liên hệ (tồn tại ở mọi sự vật, hiện tượng trong cả tự nhiên, xã hội và tư duy); đồng thời chỉ những mối liên hệ chung nhất tồn tại ở nhiều sự vật, hiện tượng của thế giới.',
+          '_(Lấy ví dụ)_',
+          '**b. Tính chất của mối liên hệ phổ biến (3 tính chất – Trang 174–175):**',
+          '**- Tính khách quan:** Mối liên hệ là cái vốn có của bản thân sự vật, hiện tượng, tồn tại độc lập với ý thức và ý muốn chủ quan của con người.',
+          '**- Tính phổ biến:** Bất kỳ ở đâu, trong tự nhiên, xã hội hay tư duy đều có vô vàn mối liên hệ đa dạng; không có sự vật, hiện tượng nào tồn tại cô lập tuyệt đối.',
+          '**- Tính đa dạng, phong phú:** Các sự vật, hiện tượng khác nhau có những mối liên hệ khác nhau, giữ vị trí, vai trò khác nhau (liên hệ bên trong – bên ngoài, chủ yếu – thứ yếu, trực tiếp – gián tiếp, tất nhiên – ngẫu nhiên, không gian – thời gian…).',
+          '_(Lấy ví dụ)_',
+          '**c. Ý nghĩa phương pháp luận (Trang 176–177):**',
+          '**- Quán triệt Nguyên tắc toàn diện:** (1) Khi nghiên cứu, xem xét đối tượng cụ thể phải đặt nó trong chỉnh thể thống nhất của tất cả các mặt, các bộ phận, các mối liên hệ của chỉnh thể đó; (2) Phải rút ra được các mặt, các mối liên hệ tất yếu, bản chất của đối tượng; (3) Xem xét đối tượng trong mối liên hệ với đối tượng khác và với môi trường xung quanh (cả trực tiếp lẫn trung gian, gián tiếp); (4) Tránh quan điểm phiến diện, một chiều, thuật ngụy biện và chủ nghĩa chiết trung.',
+          '**- Kết hợp với Nguyên tắc lịch sử – cụ thể:** Xem xét các mối liên hệ của sự vật trong không gian, thời gian và điều kiện lịch sử – cụ thể xác định.',
+          '_(Lấy ví dụ)_',
+          '**d. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 3,
-    chapter: 'Chương II • Phần II',
-    title: 'Câu 3: Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại, ý nghĩa phương pháp luận?',
-    summaryTag: 'Quy luật Lượng – Chất',
+    chapter: 'Chương 2 • Phần II (Trang 213–220)',
+    title: 'Vấn đề 3. Quy luật chuyển hoá từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại (Khái niệm, mối quan hệ biện chứng, ý nghĩa phương pháp luận, liên hệ).',
+    ref: '📖 Tham chiếu Giáo trình: Chương 2, Phần II – Mục 2.c (Trang 213–220).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. Vị trí, vai trò của quy luật:** Là một trong ba quy luật cơ bản của phép biện chứng duy vật, chỉ ra cách thức chung nhất của sự vận động và phát triển của sự vật, hiện tượng.',
-          '**b. Khái niệm:** Chất; Lượng.',
-          '**c. Nội dung quy luật:** Mối quan hệ biện chứng giữa chất và lượng thông qua các khái niệm: Độ, Điểm nút, Bước nhảy (phân tích chiều thuận lượng đổi dẫn đến chất đổi, chiều ngược lại chất mới tác động trở lại làm thay đổi lượng, các hình thức bước nhảy và lấy ví dụ minh họa).',
-          '**d. Ý nghĩa phương pháp luận (4 ý):**',
-          '- Thứ nhất, trong hoạt động nhận thức và thực tiễn phải biết tích lũy về lượng để có biến đổi về chất; không được nôn nóng (tả khuynh) cũng như không được bảo thủ (hữu khuynh).',
-          '- Thứ hai, khi lượng đã đạt đến điểm nút thì thực hiện bước nhảy là yêu cầu khách quan; khắc phục tư tưởng nôn nóng và tư tưởng bảo thủ, trì trệ.',
-          '- Thứ ba, phải có thái độ khách quan, khoa học và quyết tâm thực hiện bước nhảy khi điều kiện đã chín muồi; xác định đúng quy mô và nhịp điệu bước nhảy phù hợp với điều kiện cụ thể.',
-          '- Thứ tư, sự thay đổi về chất còn phụ thuộc vào phương thức liên kết giữa các yếu tố tạo thành sự vật, hiện tượng; do đó phải biết lựa chọn phương pháp phù hợp để tác động vào phương thức liên kết đó.',
-          '**e. Liên hệ**'
+          '**a. Vị trí, vai trò của quy luật (Trang 213):** Là một trong ba quy luật cơ bản của phép biện chứng duy vật, chỉ ra cách thức chung nhất của sự vận động và phát triển của sự vật, hiện tượng trong thế giới.',
+          '**b. Khái niệm Chất và Lượng (Trang 214–216):**',
+          '**- Chất (Trang 214):** Là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác. Chất của sự vật được quy định bởi các thuộc tính cơ bản và phương thức liên kết giữa các yếu tố tạo thành.',
+          '**- Lượng (Trang 216):** Là khái niệm dùng để chỉ tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, số lượng các thuộc tính, tổng số các bộ phận, đại lượng, tốc độ và nhịp điệu vận động, phát triển.',
+          '_(Lấy ví dụ)_',
+          '**c. Nội dung quy luật – Mối quan hệ biện chứng giữa chất và lượng (Trang 216–219):**',
+          '**- Sự thống nhất giữa chất và lượng trong một Độ:** Mỗi sự vật, hiện tượng là một thể thống nhất giữa chất và lượng. Độ là khái niệm dùng để chỉ mối liên hệ thống nhất và quy định lẫn nhau giữa chất với lượng; là giới hạn tồn tại của sự vật, hiện tượng mà trong đó sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất; sự vật, hiện tượng vẫn là nó, chưa chuyển hóa thành cái khác.',
+          '**- Những thay đổi về lượng dẫn đến những thay đổi về chất (Điểm nút và Bước nhảy):** Trong phạm vi độ, lượng thường xuyên biến đổi theo xu hướng tăng lên hoặc giảm đi. Khi sự thay đổi về lượng đạt tới giới hạn phá vỡ độ cũ gọi là Điểm nút – thời điểm bắt đầu xảy ra Bước nhảy. Bước nhảy là giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra, kết thúc một giai đoạn biến đổi về lượng, làm sự vật cũ mất đi và sự vật mới ra đời.',
+          '**- Chất mới ra đời tác động trở lại lượng:** Khi chất mới đã khẳng định mình, nó tạo ra lượng mới phù hợp (về quy mô, tốc độ, trình độ vận động mới) để hình thành sự thống nhất mới giữa chất và lượng (độ mới, điểm nút mới). Quá trình này diễn ra liên tục tạo nên sự vận động, phát triển không ngừng.',
+          '**- Các hình thức bước nhảy:** Căn cứ vào quy mô và nhịp độ có bước nhảy toàn bộ và bước nhảy cục bộ; căn cứ vào thời gian và cơ chế thay đổi có bước nhảy tức thời và bước nhảy dần dần.',
+          '_(Lấy ví dụ)_',
+          '**d. Ý nghĩa phương pháp luận (4 ý – Trang 219–220):**',
+          '**- Thứ nhất:** Trong hoạt động nhận thức và thực tiễn phải biết tích lũy về lượng để có biến đổi về chất; không được nôn nóng cũng như không được bảo thủ.',
+          '**- Thứ hai:** Khi lượng đã đạt đến điểm nút thì thực hiện bước nhảy là yêu cầu khách quan của sự vận động; phải khắc phục cả tư tưởng nôn nóng (tả khuynh – không chú trọng tích lũy lượng, muốn nhảy vọt liên tục) và tư tưởng bảo thủ, trì trệ (hữu khuynh – không dám thực hiện bước nhảy khi điều kiện chín muồi).',
+          '**- Thứ ba:** Phải có thái độ khách quan, khoa học và quyết tâm thực hiện bước nhảy khi điều kiện đã chín muồi; xác định đúng quy mô và nhịp điệu bước nhảy phù hợp với điều kiện cụ thể.',
+          '**- Thứ tư:** Sự thay đổi về chất còn phụ thuộc vào phương thức liên kết giữa các yếu tố tạo thành sự vật; do đó phải biết lựa chọn phương pháp phù hợp để tác động vào phương thức liên kết đó.',
+          '_(Lấy ví dụ)_',
+          '**e. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 4,
-    chapter: 'Chương II • Phần III',
-    title: 'Câu 4: Thực tiễn và vai trò của thực tiễn đối với nhận thức?',
-    summaryTag: 'Thực tiễn & Nhận thức',
+    chapter: 'Chương 2 • Phần III (Trang 241–247)',
+    title: 'Vấn đề 4. Thực tiễn và vai trò của thực tiễn đối với nhận thức (Khái niệm, đặc trưng, các hình thức cơ bản, vai trò của thực tiễn đối với nhận thức, liên hệ).',
+    ref: '📖 Tham chiếu Giáo trình: Chương 2, Phần III – Mục 3.b (Trang 241–247).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. Khái niệm Thực tiễn:** Theo quan điểm của triết học Mác – Lênin, thực tiễn là toàn bộ những hoạt động vật chất – cảm tính, có tính lịch sử – xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ.',
-          '**b. Đặc trưng cơ bản của thực tiễn (3 đặc trưng):**',
-          '- Là hoạt động vật chất – cảm tính.',
-          '- Là hoạt động mang tính lịch sử – xã hội của con người.',
-          '- Là hoạt động có tính mục đích nhằm cải tạo tự nhiên và xã hội phục vụ con người.',
-          '**c. Các hình thức cơ bản của thực tiễn (3 hình thức):**',
-          '- Hoạt động sản xuất vật chất (cơ bản, quyết định nhất).',
-          '- Hoạt động chính trị – xã hội.',
-          '- Hoạt động thực nghiệm khoa học.',
-          '**d. Vai trò của thực tiễn đối với nhận thức** (lưu ý: có thể tách thành câu hỏi riêng nên cần trình bày sâu, phân tích đầy đủ các ý):',
-          '- Thực tiễn là cơ sở, động lực của nhận thức.',
-          '- Thực tiễn là mục đích của nhận thức.',
-          '- Thực tiễn là tiêu chuẩn của chân lý (mang tính tuyệt đối và tính tương đối).',
-          '**e. Ý nghĩa phương pháp luận (Quán triệt nguyên tắc thực tiễn):**',
-          '+ Nhận thức sự vật phải gắn với nhu cầu thực tiễn; lý luận phải bám sát thực tiễn, khái quát kinh nghiệm thực tiễn.',
-          '+ Phải lấy thực tiễn làm tiêu chuẩn kiểm tra sự đúng sai của kết quả nhận thức; hoạt động thực tiễn phải có lý luận khoa học soi đường.',
-          '+ Tăng cường tổng kết thực tiễn để bổ sung, hoàn thiện lý luận; khắc phục bệnh kinh nghiệm và bệnh giáo điều.',
-          '**f. Liên hệ**'
+          '**a. Khái niệm Thực tiễn (Trang 241):** Theo quan điểm của triết học Mác – Lênin, thực tiễn là toàn bộ những hoạt động vật chất – cảm tính, có tính lịch sử – xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ.',
+          '_(Lấy ví dụ)_',
+          '**b. Đặc trưng cơ bản của thực tiễn (3 đặc trưng – Trang 241–242):**',
+          '**- Thứ nhất:** Thực tiễn không phải là toàn bộ hoạt động của con người mà chỉ là những hoạt động vật chất – cảm tính (con người sử dụng lực lượng vật chất, công cụ vật chất tác động vào đối tượng vật chất để làm biến đổi chúng).',
+          '**- Thứ hai:** Hoạt động thực tiễn là những hoạt động mang tính lịch sử – xã hội của con người (diễn ra trong xã hội, có sự truyền thụ kinh nghiệm qua các thế hệ và bị giới hạn bởi điều kiện lịch sử – xã hội cụ thể).',
+          '**- Thứ ba:** Thực tiễn là hoạt động có tính mục đích nhằm cải tạo tự nhiên và xã hội phục vụ con người (khác với hoạt động bản năng, thụ động của động vật).',
+          '_(Lấy ví dụ)_',
+          '**c. Các hình thức cơ bản của thực tiễn (3 hình thức – Trang 242–244):**',
+          '**- Hoạt động sản xuất vật chất:** Là hình thức thực tiễn có sớm nhất, cơ bản nhất, quan trọng nhất, quyết định sự tồn tại và phát triển của xã hội và các hình thức thực tiễn khác.',
+          '**- Hoạt động chính trị – xã hội:** Là hoạt động thực tiễn thể hiện tính tự giác cao của con người nhằm biến đổi, cải tạo xã hội, phát triển các thiết chế và quan hệ xã hội.',
+          '**- Hoạt động thực nghiệm khoa học:** Là hình thức đặc biệt của thực tiễn, trong đó con người chủ động tạo ra những điều kiện không có sẵn trong tự nhiên để tiến hành thí nghiệm, kiểm chứng lý thuyết và ứng dụng khoa học – công nghệ vào đời sống.',
+          '_(Lấy ví dụ)_',
+          '**d. Vai trò của thực tiễn đối với nhận thức (Trang 244–247):**',
+          '**- Thực tiễn là cơ sở, động lực của nhận thức:** Thông qua hoạt động thực tiễn, con người tác động vào thế giới khách quan buộc sự vật bộc lộ thuộc tính, quy luật, cung cấp tài liệu cho nhận thức; đồng thời thực tiễn luôn đặt ra nhu cầu, nhiệm vụ mới thúc đẩy các ngành khoa học ra đời, rèn luyện giác quan và chế tạo công cụ nhận thức.',
+          '**- Thực tiễn là mục đích của nhận thức:** Nhận thức của con người nảy sinh từ nhu cầu thực tiễn và quay trở lại phục vụ, soi đường, chỉ đạo thực tiễn; tri thức khoa học chỉ có ý nghĩa thực sự khi được vận dụng vào đời sống.',
+          '**- Thực tiễn là tiêu chuẩn của chân lý:** Thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra tính đúng đắn của tri thức (vật chất hóa tri thức). Tiêu chuẩn thực tiễn vừa có tính tuyệt đối (là tiêu chuẩn khách quan duy nhất), vừa có tính tương đối (thực tiễn luôn vận động, phát triển qua từng giai đoạn lịch sử).',
+          '_(Lấy ví dụ)_',
+          '**e. Ý nghĩa phương pháp luận (Quán triệt nguyên tắc thực tiễn – Trang 247):** Nhận thức sự vật phải gắn liền với nhu cầu thực tiễn; lý luận phải bám sát thực tiễn và tổng kết thực tiễn để bổ sung, phát triển lý luận; lấy thực tiễn làm tiêu chuẩn kiểm tra chân lý; khắc phục bệnh kinh nghiệm và bệnh giáo điều.',
+          '_(Lấy ví dụ)_',
+          '**f. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 5,
-    chapter: 'Chương III • Phần I',
-    title: 'Câu 5: Biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội',
-    summaryTag: 'CSHT & KTTT',
+    chapter: 'Chương 3 • Phần I (Trang 277–287)',
+    title: 'Vấn đề 5. Biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng (Khái niệm, nội dung quy luật, ý nghĩa phương pháp luận, liên hệ).',
+    ref: '📖 Tham chiếu Giáo trình: Chương 3, Phần I – Mục 3 (Trang 277–287).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. Khái niệm và kết cấu:**',
-          '**- Cơ sở hạ tầng (CSHT):** Là toàn bộ những quan hệ sản xuất của một xã hội trong sự vận động hiện thực của chúng hợp thành cơ cấu kinh tế của xã hội đó (gồm: quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư, quan hệ sản xuất mầm mống).',
-          '**- Kiến trúc thượng tầng (KTTT):** Là toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế xã hội tương ứng cùng những quan hệ nội tại của thượng tầng hình thành trên một cơ sở hạ tầng nhất định (gồm hệ thống các hình thái ý thức xã hội và các thiết chế tương ứng, trong đó Nhà nước có quyền lực mạnh nhất).',
-          '**b. Nội dung quy luật:**',
-          '+ Vai trò quyết định của cơ sở hạ tầng đối với kiến trúc thượng tầng.',
-          '+ Sự tác động trở lại của kiến trúc thượng tầng đối với cơ sở hạ tầng (tác động cùng chiều thúc đẩy và tác động ngược chiều kìm hãm; đặc biệt là vai trò của Nhà nước và đường lối chính trị).',
-          '**c. Ý nghĩa phương pháp luận:** Nhận thức và giải quyết đúng đắn mối quan hệ biện chứng giữa kinh tế và chính trị (kinh tế quyết định chính trị, chính trị tác động trở lại mạnh mẽ đối với kinh tế; tránh tuyệt đối hóa kinh tế rơi vào duy vật tầm thường hoặc tuyệt đối hóa chính trị rơi vào chủ quan, duy ý chí).',
-          '**d. Liên hệ**'
+          '**a. Khái niệm và kết cấu (Trang 277–279):**',
+          '**- Cơ sở hạ tầng (CSHT):** Là toàn bộ những quan hệ sản xuất của một xã hội trong sự vận động hiện thực của chúng hợp thành cơ cấu kinh tế của xã hội đó. Kết cấu của CSHT gồm: quan hệ sản xuất thống trị (giữ vai trò chủ đạo, đặc trưng cho xã hội), quan hệ sản xuất tàn dư và quan hệ sản xuất mầm mống.',
+          '**- Kiến trúc thượng tầng (KTTT):** Là toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế xã hội tương ứng cùng những quan hệ nội tại của thượng tầng hình thành trên một cơ sở hạ tầng nhất định. Kết cấu của KTTT gồm: hệ thống các hình thái ý thức xã hội (chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, triết học…) và các thiết chế xã hội tương ứng (nhà nước, đảng phái, giáo hội, đoàn thể…), trong đó Nhà nước là bộ phận có quyền lực mạnh nhất.',
+          '_(Lấy ví dụ)_',
+          '**b. Nội dung quy luật biện chứng giữa CSHT và KTTT (Trang 279–286):**',
+          '**- Vai trò quyết định của cơ sở hạ tầng đối với kiến trúc thượng tầng:** CSHT nào thì sinh ra KTTT ấy (quyết định nguồn gốc, cơ cấu, tính chất và sự vận động, phát triển của KTTT). Trong xã hội có đối kháng giai cấp, giai cấp nào thống trị về kinh tế thì cũng chiếm địa vị thống trị về chính trị và tư tưởng. Khi CSHT thay đổi căn bản (do lực lượng sản xuất phát triển) thì sớm muộn KTTT cũng biến đổi căn bản theo (có bộ phận biến đổi nhanh như chính trị, pháp luật; có bộ phận biến đổi chậm hơn như đạo đức, tôn giáo, nghệ thuật).',
+          '**- Sự tác động trở lại của kiến trúc thượng tầng đối với cơ sở hạ tầng:** KTTT có tính độc lập tương đối và tác động mạnh mẽ trở lại CSHT (bảo vệ, củng cố và phát triển CSHT sinh ra nó; đấu tranh xóa bỏ tàn dư CSHT cũ). Sự tác động diễn ra theo hai chiều hướng: nếu KTTT phản ánh đúng quy luật kinh tế khách quan sẽ thúc đẩy kinh tế phát triển; nếu phản ánh sai lệch, đi ngược quy luật sẽ kìm hãm sự phát triển kinh tế. Trong các yếu tố của KTTT, Nhà nước giữ vai trò tác động trực tiếp và mạnh mẽ nhất đối với CSHT.',
+          '_(Lấy ví dụ)_',
+          '**c. Ý nghĩa phương pháp luận (Trang 286–287):** Là cơ sở khoa học để nhận thức và giải quyết đúng đắn mối quan hệ biện chứng giữa kinh tế và chính trị. Kinh tế quyết định chính trị, chính trị là sự biểu hiện tập trung của kinh tế và tác động trở lại kinh tế. Tránh hai sai lầm: tuyệt đối hóa kinh tế, hạ thấp chính trị (rơi vào duy vật tầm thường) hoặc tuyệt đối hóa chính trị, bất chấp quy luật kinh tế (rơi vào chủ quan, duy ý chí).',
+          '_(Lấy ví dụ)_',
+          '**d. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 6,
-    chapter: 'Chương III • Phần II',
-    title: 'Câu 6: Khái niệm, đặc trưng của dân tộc',
-    summaryTag: 'Dân tộc',
+    chapter: 'Chương 3 • Phần II (Trang 332–340)',
+    title: 'Vấn đề 6. Khái niệm, đặc trưng của dân tộc, liên hệ.',
+    ref: '📖 Tham chiếu Giáo trình: Chương 3, Phần II – Mục 2.b (Trang 332–340).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. Khái niệm Dân tộc:** Hiểu theo nghĩa rộng (quốc gia – dân tộc) và nghĩa hẹp (cộng đồng tộc người); quan điểm của các nhà kinh điển chủ nghĩa Mác – Lênin và định nghĩa khái quát về dân tộc.',
-          '**b. 5 đặc trưng cơ bản của dân tộc** (lưu ý: đặc trưng về văn hóa có thể tách thành câu hỏi riêng, cần học kỹ toàn bộ trong giáo trình):',
-          '- Dân tộc là một cộng đồng người ổn định trên một lãnh thổ thống nhất.',
-          '- Dân tộc là một cộng đồng thống nhất về ngôn ngữ.',
-          '- Dân tộc là một cộng đồng thống nhất về kinh tế.',
-          '- Dân tộc là một cộng đồng bền vững về văn hóa, tâm lý và tính cách.',
-          '- Dân tộc là một cộng đồng người có một nhà nước và pháp luật thống nhất.',
-          '**c. Liên hệ**'
+          '**a. Khái niệm Dân tộc (Trang 332–333):**',
+          '**- Hai nghĩa phổ biến:** Theo nghĩa rộng (nation) dùng để chỉ quốc gia – dân tộc (như Việt Nam, Trung Quốc, Anh, Pháp…); theo nghĩa hẹp (ethnie) dùng để chỉ cộng đồng tộc người trong một quốc gia (như dân tộc Kinh, Tày, Nùng, Mông, Dao, Êđê, Khmer…).',
+          '**- Định nghĩa khái quát:** Dân tộc là một cộng đồng người ổn định, được hình thành trong lịch sử trên cơ sở một lãnh thổ, một ngôn ngữ, một nền kinh tế thống nhất, một nền văn hóa và tâm lý, tính cách bền vững, với một nhà nước và pháp luật thống nhất.',
+          '_(Lấy ví dụ)_',
+          '**b. Năm đặc trưng cơ bản của dân tộc (Trang 333–338 – lưu ý: đặc trưng về văn hóa có thể tách thành câu hỏi riêng, sinh viên cần nắm kỹ toàn bộ nội dung trong giáo trình):**',
+          '**- Thứ nhất, dân tộc là một cộng đồng người ổn định trên một lãnh thổ thống nhất:** Lãnh thổ là địa bàn sinh tồn và phát triển của dân tộc, thuộc chủ quyền thiêng liêng của quốc gia – dân tộc (bao gồm đất liền, vùng biển, vùng trời, hải đảo và thềm lục địa), được xác định bằng biên giới quốc gia và thể chế hóa bằng pháp luật.',
+          '**- Thứ hai, dân tộc là một cộng đồng thống nhất về ngôn ngữ:** Mỗi tộc người có thể có tiếng nói riêng, nhưng mỗi quốc gia – dân tộc đều có một ngôn ngữ chung thống nhất (về cấu trúc ngữ pháp và kho từ vựng cơ bản) làm công cụ giao tiếp chung và gắn kết toàn thể cộng đồng.',
+          '**- Thứ ba, dân tộc là một cộng đồng thống nhất về kinh tế:** Các mối liên hệ kinh tế – thị trường thường xuyên, bền chặt trên một nền kinh tế độc lập, tự chủ là nhân tố vật chất gắn kết các giai cấp, tầng lớp và tộc người thành một khối thống nhất.',
+          '**- Thứ tư, dân tộc là một cộng đồng bền vững về văn hóa, tâm lý và tính cách:** Văn hóa là “bộ gen”, là “căn cước” của mỗi dân tộc, mang tính thống nhất trong đa dạng (thể hiện qua phong tục, tập quán, tín ngưỡng, giá trị tinh thần…), là nền tảng tinh thần và công cụ bảo vệ độc lập dân tộc trong quá trình hội nhập (“hòa nhập nhưng không hòa tan”).',
+          '**- Thứ năm, dân tộc là một cộng đồng người có một nhà nước và pháp luật thống nhất:** Đây là đặc trưng cơ bản phân biệt dân tộc – quốc gia với dân tộc – tộc người; dân tộc – quốc gia – nhà nước gắn bó thống nhất không thể tách rời.',
+          '_(Lấy ví dụ)_',
+          '**c. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 7,
-    chapter: 'Chương III • Phần III',
-    title: 'Câu 7: Đặc trưng, chức năng của nhà nước',
-    summaryTag: 'Nhà nước & ĐH XIV',
+    chapter: 'Chương 3 • Phần III (Trang 354–371)',
+    title: 'Vấn đề 7. Đặc trưng, chức năng của nhà nước, liên hệ.',
+    ref: '📖 Tham chiếu Giáo trình: Chương 3, Phần III – Mục 1.c, 1.d (Trang 354–360) và phần vận dụng ở Việt Nam (Trang 366–371).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. 3 đặc trưng cơ bản của nhà nước:** Quản lý cư dân trên một vùng lãnh thổ nhất định; có hệ thống các cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế đối với mọi thành viên; có hệ thống thuế khóa để nuôi bộ máy chính quyền.',
-          '**b. Chức năng cơ bản của nhà nước:** Chức năng thống trị chính trị và chức năng xã hội (mối quan hệ giữa hai chức năng); chức năng đối nội và chức năng đối ngoại (mối quan hệ giữa hai chức năng).',
-          '**c. Liên hệ quá trình xây dựng Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam (theo Văn kiện Đại hội XII, XIII và XIV của Đảng):** Nhấn mạnh bản chất Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân đặt dưới sự lãnh đạo của Đảng; đặc biệt cập nhật các điểm mới nổi bật của Đại hội XIV (2026): nâng cao năng lực quản lý, quản trị quốc gia và kiến tạo phát triển; thống nhất quyền lực nhà nước đi đôi với phân công rành mạch, phối hợp chặt chẽ và tăng cường kiểm soát quyền lực giữa lập pháp, hành pháp, tư pháp dưới sự giám sát của nhân dân; cụ thể hóa cơ chế “Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ” đúng vai, đúng chức năng, đúng thẩm quyền.'
+          '**a. Ba đặc trưng cơ bản của nhà nước (Trang 354–356):**',
+          '**- Một là, nhà nước quản lý cư dân trên một vùng lãnh thổ nhất định:** Khác với thị tộc, bộ lạc tổ chức theo huyết thống, nhà nước phân chia và quản lý dân cư theo đơn vị hành chính – lãnh thổ; quyền lực nhà nước có hiệu lực với mọi cá nhân, tổ chức trong phạm vi biên giới quốc gia.',
+          '**- Hai là, nhà nước có hệ thống các cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế đối với mọi thành viên:** Gồm quân đội, cảnh sát, nhà tù, tòa án và bộ máy hành chính chuyên nghiệp sử dụng pháp luật để duy trì trật tự và bảo vệ lợi ích của giai cấp cầm quyền.',
+          '**- Ba là, nhà nước có hệ thống thuế khóa để nuôi bộ máy chính quyền:** Nhà nước thu thuế và phát hành quốc trái để bảo đảm nguồn tài chính duy trì hoạt động của bộ máy công quyền.',
+          '_(Lấy ví dụ)_',
+          '**b. Các chức năng cơ bản của nhà nước (Trang 357–360):**',
+          '**- Chức năng thống trị chính trị và chức năng xã hội:** Chức năng thống trị chính trị (chức năng giai cấp) là việc nhà nước dùng bộ máy quyền lực trấn áp sự phản kháng của các lực lượng đối lập để bảo vệ địa vị giai cấp thống trị (giữ vai trò quyết định, chi phối). Chức năng xã hội là việc nhà nước quản lý, điều hành các công việc chung của toàn xã hội (thủy lợi, giao thông, y tế, giáo dục, bảo vệ môi trường…), là cơ sở để sự thống trị chính trị tồn tại lâu dài.',
+          '**- Chức năng đối nội và chức năng đối ngoại:** Chức năng đối nội là thực hiện đường lối chính trị, kinh tế, văn hóa, xã hội, pháp luật trong phạm vi quốc gia (giữ vai trò chủ yếu). Chức năng đối ngoại là triển khai chính sách quan hệ với các quốc gia, tổ chức quốc tế nhằm bảo vệ chủ quyền lãnh thổ và mở rộng hợp tác phát triển. Hai chức năng này thống nhất, hỗ trợ lẫn nhau.',
+          '_(Lấy ví dụ)_',
+          '**c. Liên hệ quá trình xây dựng Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam (theo Văn kiện Đại hội XII, XIII và XIV của Đảng – Trang 366–371):** Nhà nước pháp quyền XHCN Việt Nam mang bản chất giai cấp công nhân, tính nhân dân rộng rãi và tính dân tộc sâu sắc; là Nhà nước của Nhân dân, do Nhân dân và vì Nhân dân đặt dưới sự lãnh đạo của Đảng theo nguyên tắc “Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ”. Văn kiện Đại hội XIV (năm 2026) nhấn mạnh các điểm mới: nâng cao năng lực quản lý, quản trị quốc gia và kiến tạo phát triển; quyền lực nhà nước là thống nhất nhưng phân công rành mạch, phối hợp chặt chẽ và tăng cường kiểm soát quyền lực giữa lập pháp, hành pháp, tư pháp dưới sự giám sát của Nhân dân; cụ thể hóa cơ chế “Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ” đúng vai, đúng chức năng, đúng thẩm quyền.',
+          '_(Lấy ví dụ)_',
+          '**d. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   },
   {
     id: 8,
-    chapter: 'Chương III • Phần IV',
-    title: 'Câu 8: Tính độc lập tương đối của ý thức xã hội',
-    summaryTag: 'Ý thức xã hội',
+    chapter: 'Chương 3 • Phần IV (Trang 385–410)',
+    title: 'Vấn đề 8. Tính độc lập tương đối của ý thức xã hội, liên hệ.',
+    ref: '📖 Tham chiếu Giáo trình: Chương 3, Phần IV – Mục 1 (Trang 385–386), Mục 2 (Trang 387–390) và Mục 3 (Trang 404–410).',
     sections: [
       {
         heading: 'Nội dung chi tiết',
         bullets: [
-          '**a. Khái niệm tồn tại xã hội (TTXH) và ý thức xã hội (YTXH):**',
-          '**- Tồn tại xã hội:** Là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội (gồm: phương thức sản xuất vật chất – yếu tố cơ bản nhất, điều kiện tự nhiên – hoàn cảnh địa lý, dân số và mật độ dân số).',
-          '**- Ý thức xã hội:** Là mặt tinh thần của đời sống xã hội, là bộ phận hợp thành của văn hóa tinh thần của xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn phát triển nhất định.',
+          '**a. Khái niệm tồn tại xã hội (TTXH) và ý thức xã hội (YTXH) (Trang 385–387, 404):**',
+          '**- Tồn tại xã hội:** Là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội (gồm 3 yếu tố cơ bản: phương thức sản xuất vật chất – giữ vai trò quyết định nhất; điều kiện tự nhiên – hoàn cảnh địa lý; dân số và mật độ dân số).',
+          '**- Ý thức xã hội:** Là mặt tinh thần của đời sống xã hội, là bộ phận hợp thành của văn hóa tinh thần của xã hội, bao gồm tâm lý xã hội và hệ tư tưởng xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn phát triển nhất định.',
           '**- Khái quát mối quan hệ:** TTXH và YTXH có mối quan hệ biện chứng tác động qua lại lẫn nhau, trong đó TTXH quyết định YTXH, nhưng YTXH có tính độc lập tương đối và tác động trở lại TTXH.',
-          '**b. 5 biểu hiện tính độc lập tương đối của ý thức xã hội:**',
-          '+ Ý thức xã hội thường lạc hậu hơn tồn tại xã hội (và 3 nguyên nhân cơ bản).',
-          '+ Ý thức xã hội có thể vượt trước tồn tại xã hội.',
-          '+ Ý thức xã hội có tính kế thừa.',
-          '+ Sự tác động qua lại giữa các hình thái ý thức xã hội.',
-          '+ Ý thức xã hội tác động trở lại tồn tại xã hội.',
-          '**c. Liên hệ**'
+          '_(Lấy ví dụ)_',
+          '**b. Năm biểu hiện tính độc lập tương đối của ý thức xã hội (Trang 404–410):**',
+          '+ **Thứ nhất, ý thức xã hội thường lạc hậu hơn tồn tại xã hội (Trang 404–406):** Nhiều khi xã hội cũ đã mất đi nhưng ý thức xã hội do nó sản sinh ra vẫn tồn tại dai dẳng do 3 nguyên nhân: (1) Tồn tại xã hội biến đổi quá nhanh nên ý thức xã hội chưa kịp phản ánh; (2) Do sức mạnh bảo thủ của thói quen, tập quán, truyền thống lâu đời; (3) Ý thức xã hội gắn với lợi ích của các tập đoàn, giai cấp lạc hậu nên họ cố tình níu kéo.',
+          '+ **Thứ hai, ý thức xã hội có thể vượt trước tồn tại xã hội (Trang 406–407):** Trong những điều kiện nhất định, các tư tưởng khoa học và triết học tiên tiến có thể phản ánh đúng quy luật vận động khách quan nên dự báo vượt trước tồn tại xã hội rất xa (như dự báo của C. Mác về tri thức khoa học trở thành lực lượng sản xuất trực tiếp).',
+          '+ **Thứ ba, ý thức xã hội có tính kế thừa (Trang 407–408):** Các quan điểm, học thuyết tinh thần của thời đại sau luôn tiếp thu, kế thừa có chọn lọc những tiền đề tư tưởng đã có từ các giai đoạn lịch sử trước đó.',
+          '+ **Thứ tư, sự tác động qua lại giữa các hình thái ý thức xã hội (Trang 408–409):** Các hình thái như chính trị, pháp quyền, đạo đức, khoa học, triết học, nghệ thuật, tôn giáo luôn tác động, chi phối lẫn nhau trong quá trình phát triển (trong thời đại ngày nay, ý thức chính trị giữ vai trò chủ đạo và chi phối mạnh mẽ các hình thái khác).',
+          '+ **Thứ năm, ý thức xã hội tác động trở lại tồn tại xã hội (Trang 409–410):** Ý thức xã hội tiến bộ, khoa học sẽ thúc đẩy tồn tại xã hội phát triển; ngược lại, ý thức xã hội lạc hậu, phản động sẽ kìm hãm sự phát triển của xã hội.',
+          '_(Lấy ví dụ)_',
+          '**c. Liên hệ bản thân và ngành học:** Hãy phân tích thành khoảng 4 đến 6 ý gắn với bản thân và ngành học'
         ]
       }
     ]
   }
 ];
+
 window.TRIET_ESSAY_FLASHCARDS = [
-  { id: 1, topicId: 1, front: 'Nguồn gốc tự nhiên của ý thức gồm những yếu tố nào?', back: '1) Bộ óc con người (khí quan vật chất của ý thức).\n2) Sự tác động của thế giới khách quan vào bộ óc người thông qua thuộc tính phản ánh (hình thức phản ánh cao nhất của thế giới vật chất).' },
-  { id: 2, topicId: 1, front: 'Nguồn gốc xã hội của ý thức là gì? Yếu tố nào quyết định trực tiếp?', back: 'Gồm Lao động và Ngôn ngữ:\n• Hoạt động thực tiễn, lao động sản xuất là nguồn gốc trực tiếp quyết định sự ra đời của ý thức.\n• Ngôn ngữ là “vỏ vật chất của tư duy”.' },
-  { id: 3, topicId: 1, front: 'Nêu 3 mặt thống nhất trong tính tích cực, sáng tạo của ý thức?', back: '1) Trao đổi thông tin hai chiều giữa chủ thể và khách thể.\n2) Mô hình hóa đối tượng trong tư duy dưới dạng hình ảnh tinh thần.\n3) Hiện thực hóa tư tưởng thông qua hoạt động thực tiễn.' },
-  { id: 4, topicId: 1, front: 'Vật chất quyết định ý thức ở 4 phương diện nào?', back: '1) Quyết định nguồn gốc của ý thức.\n2) Quyết định nội dung của ý thức.\n3) Quyết định bản chất của ý thức.\n4) Quyết định sự vận động, phát triển của ý thức.' },
-  { id: 5, topicId: 1, front: 'Ý nghĩa phương pháp luận từ mối quan hệ vật chất – ý thức là gì?', back: '• Tôn trọng tính khách quan: xuất phát từ thực tế khách quan, hành động theo quy luật.\n• Phát huy tính năng động chủ quan: phát huy sáng tạo của ý thức, chống chủ quan duy ý chí và thụ động, ỷ lại.' },
-  { id: 6, topicId: 2, front: 'Nêu 3 tính chất của mối liên hệ phổ biến?', back: '1) Tính khách quan.\n2) Tính phổ biến.\n3) Tính đa dạng, phong phú.' },
-  { id: 7, topicId: 2, front: 'Nguyên tắc toàn diện yêu cầu điều gì và chống những khuynh hướng nào?', back: '• Yêu cầu: Xem xét đối tượng trong chỉnh thể thống nhất các mặt, mối liên hệ; rút ra mối liên hệ tất yếu, bản chất; đặt trong môi trường xung quanh.\n• Chống: Quan điểm phiến diện một chiều, thuật ngụy biện và chủ nghĩa chiết trung.' },
-  { id: 8, topicId: 3, front: 'Phân biệt Độ, Điểm nút và Bước nhảy trong quy luật Lượng – Chất?', back: '• Độ: Khoảng giới hạn lượng đổi chưa làm chất đổi căn bản.\n• Điểm nút: Giới hạn mà tại đó lượng đổi đủ làm chất đổi.\n• Bước nhảy: Quá trình chuyển hóa về chất do thay đổi về lượng trước đó gây ra.' },
-  { id: 9, topicId: 3, front: 'Nêu 4 ý nghĩa phương pháp luận của quy luật Lượng – Chất?', back: '1) Tích lũy về lượng, tránh nôn nóng (tả khuynh) & bảo thủ (hữu khuynh).\n2) Thực hiện bước nhảy khi đạt điểm nút.\n3) Quyết tâm, chọn quy mô & nhịp điệu bước nhảy phù hợp.\n4) Chú trọng tác động vào phương thức liên kết.' },
-  { id: 10, topicId: 4, front: 'Nêu 3 đặc trưng và 3 hình thức cơ bản của thực tiễn?', back: '• 3 đặc trưng: Vật chất – cảm tính; Lịch sử – xã hội; Có mục đích cải tạo tự nhiên & xã hội.\n• 3 hình thức: Sản xuất vật chất (quyết định nhất); Chính trị – xã hội; Thực nghiệm khoa học.' },
-  { id: 11, topicId: 4, front: 'Thực tiễn giữ những vai trò gì đối với nhận thức?', back: '1) Cơ sở, động lực của nhận thức.\n2) Mục đích của nhận thức.\n3) Tiêu chuẩn của chân lý (vừa mang tính tuyệt đối vừa mang tính tương đối).' },
-  { id: 12, topicId: 4, front: 'Nguyên tắc thực tiễn đòi hỏi khắc phục hai căn bệnh tư duy nào?', back: '1) Bệnh kinh nghiệm (tuyệt đối hóa kinh nghiệm vụn vặt, coi thường lý luận).\n2) Bệnh giáo điều (áp dụng lý luận máy móc, xa rời thực tiễn lịch sử – cụ thể).' },
-  { id: 13, topicId: 5, front: 'Kết cấu của Cơ sở hạ tầng (CSHT) gồm những thành phần nào?', back: 'Toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế:\n1) QHSX thống trị (giữ vai trò chủ đạo).\n2) QHSX tàn dư của xã hội cũ.\n3) QHSX mầm mống của xã hội tương lai.' },
-  { id: 14, topicId: 5, front: 'Trong Kiến trúc thượng tầng (KTTT), yếu tố nào có quyền lực mạnh nhất và tác động thế nào?', back: '• Nhà nước có quyền lực mạnh nhất.\n• Tác động theo 2 chiều: Cùng chiều quy luật kinh tế thì thúc đẩy; ngược chiều thì kìm hãm sự phát triển kinh tế.' },
-  { id: 15, topicId: 6, front: 'Phân biệt khái niệm Dân tộc theo nghĩa rộng và nghĩa hẹp?', back: '• Nghĩa rộng: Chỉ quốc gia – dân tộc (toàn thể nhân dân một nước).\n• Nghĩa hẹp: Chỉ cộng đồng tộc người (như 54 dân tộc ở Việt Nam).' },
-  { id: 16, topicId: 6, front: 'Kể tên 5 đặc trưng cơ bản của dân tộc?', back: '1) Cộng đồng ổn định trên lãnh thổ thống nhất.\n2) Thống nhất về ngôn ngữ.\n3) Thống nhất về kinh tế.\n4) Bền vững về văn hóa, tâm lý và tính cách.\n5) Có một nhà nước và pháp luật thống nhất.' },
-  { id: 17, topicId: 7, front: 'Nhà nước có 3 đặc trưng cơ bản nào?', back: '1) Quản lý cư dân trên một vùng lãnh thổ nhất định.\n2) Có hệ thống cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế.\n3) Có hệ thống thuế khóa để nuôi bộ máy chính quyền.' },
-  { id: 18, topicId: 7, front: 'Điểm mới nổi bật của Văn kiện Đại hội XIV (2026) về Nhà nước pháp quyền XHCN Việt Nam?', back: '1) Nâng cao năng lực quản lý, quản trị quốc gia và kiến tạo phát triển.\n2) Thống nhất quyền lực gắn với phân công rành mạch, phối hợp chặt chẽ và kiểm soát quyền lực giữa lập pháp, hành pháp, tư pháp.\n3) Cụ thể hóa cơ chế “Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ”.' },
-  { id: 19, topicId: 8, front: 'Tồn tại xã hội (TTXH) gồm 3 yếu tố cơ bản nào?', back: '1) Phương thức sản xuất vật chất (cơ bản, quyết định nhất).\n2) Điều kiện tự nhiên – hoàn cảnh địa lý.\n3) Dân số và mật độ dân số.' },
-  { id: 20, topicId: 8, front: 'Kể tên 5 biểu hiện tính độc lập tương đối của ý thức xã hội?', back: '1) Thường lạc hậu hơn TTXH.\n2) Có thể vượt trước TTXH.\n3) Có tính kế thừa.\n4) Sự tác động qua lại giữa các hình thái YTXH.\n5) Tác động trở lại TTXH.' }
+  { id: 1, topicId: 1, front: 'Nguồn gốc tự nhiên của ý thức (Trang 137–139) gồm những yếu tố nào?', back: '1) Bộ óc con người: dạng vật chất sống có tổ chức cao nhất (khoảng 14–15 tỉ tế bào thần kinh), là khí quan vật chất của ý thức.\n2) Thế giới khách quan tác động vào bộ óc người thông qua thuộc tính phản ánh (từ phản ánh vật lý – hóa học, sinh học, tâm lý động vật đến ý thức người).' },
+  { id: 2, topicId: 1, front: 'Nguồn gốc xã hội của ý thức (Trang 140–143) gồm nhân tố nào? Vai trò?', back: 'Là điều kiện đủ, trực tiếp quyết định sự ra đời của ý thức, gồm:\n1) Lao động: sử dụng công cụ tác động vào tự nhiên làm bộ óc vượn chuyển biến thành bộ óc người, hình thành tư duy trừu tượng.\n2) Ngôn ngữ: “vỏ vật chất của tư duy”, công cụ khái quát hóa và truyền đạt tri thức.' },
+  { id: 3, topicId: 1, front: 'Bản chất sáng tạo của ý thức (Trang 144–148) thống nhất ba mặt nào?', back: '1) Trao đổi thông tin có định hướng, chọn lọc giữa chủ thể và đối tượng.\n2) Mô hình hóa đối tượng trong tư duy dưới dạng hình ảnh tinh thần.\n3) Chuyển hóa mô hình từ tư duy ra hiện thực khách quan qua hoạt động thực tiễn (sáng tạo ra “giới tự nhiên thứ hai”).' },
+  { id: 4, topicId: 1, front: 'Vật chất quyết định ý thức ở 4 khía cạnh nào (Trang 157–161)?', back: '1) Quyết định nguồn gốc của ý thức.\n2) Quyết định nội dung của ý thức.\n3) Quyết định bản chất của ý thức.\n4) Quyết định sự vận động, phát triển của ý thức.' },
+  { id: 5, topicId: 1, front: 'Ý nghĩa phương pháp luận từ mối quan hệ vật chất – ý thức (Trang 163–164)?', back: '• Quán triệt nguyên tắc tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan.\n• Xuất phát từ thực tế khách quan, tôn trọng quy luật, chống bệnh chủ quan duy ý chí.\n• Phát huy sáng tạo của nhân tố con người, chống thụ động, bảo thủ, ỷ lại.' },
+  { id: 6, topicId: 2, front: 'Nêu 3 tính chất của mối liên hệ phổ biến (Trang 174–175)?', back: '1) Tính khách quan: vốn có của bản thân sự vật, độc lập với ý muốn chủ quan.\n2) Tính phổ biến: tồn tại ở mọi nơi trong tự nhiên, xã hội và tư duy; không có sự vật cô lập tuyệt đối.\n3) Tính đa dạng, phong phú: bên trong–bên ngoài, chủ yếu–thứ yếu, trực tiếp–gián tiếp, tất nhiên–ngẫu nhiên…' },
+  { id: 7, topicId: 2, front: '4 nội dung của Nguyên tắc toàn diện (Trang 176–177) và kết hợp nguyên tắc nào?', back: '1) Đặt đối tượng trong chỉnh thể thống nhất của tất cả các mặt, bộ phận, mối liên hệ.\n2) Rút ra các mặt, mối liên hệ tất yếu, bản chất.\n3) Xem xét trong mối liên hệ với đối tượng khác và môi trường xung quanh.\n4) Tránh phiến diện, một chiều, ngụy biện, chiết trung.\n• Kết hợp với Nguyên tắc lịch sử – cụ thể.' },
+  { id: 8, topicId: 3, front: 'Phân biệt Chất, Lượng, Độ, Điểm nút và Bước nhảy (Trang 214–219)?', back: '• Chất: tính quy định khách quan vốn có làm sự vật là nó (do thuộc tính cơ bản & phương thức liên kết quy định).\n• Lượng: quy mô, trình độ, số lượng, tốc độ, nhịp điệu.\n• Độ: giới hạn lượng đổi chưa làm chất đổi.\n• Điểm nút: giới hạn phá vỡ độ cũ, bắt đầu xảy ra Bước nhảy.\n• Bước nhảy: giai đoạn chuyển hóa cơ bản về chất (toàn bộ/cục bộ; tức thời/dần dần).' },
+  { id: 9, topicId: 3, front: 'Nêu 4 ý nghĩa phương pháp luận của quy luật Lượng – Chất (Trang 219–220)?', back: '1) Tích lũy về lượng để biến đổi về chất; tránh nôn nóng và bảo thủ.\n2) Thực hiện bước nhảy khi đạt điểm nút; khắc phục bệnh tả khuynh (nôn nóng) và hữu khuynh (trì trệ).\n3) Khách quan, khoa học, quyết tâm thực hiện bước nhảy đúng quy mô & nhịp điệu.\n4) Lựa chọn phương pháp phù hợp tác động vào phương thức liên kết.' },
+  { id: 10, topicId: 4, front: 'Nêu 3 đặc trưng và 3 hình thức cơ bản của thực tiễn (Trang 241–244)?', back: '• 3 đặc trưng: (1) Hoạt động vật chất – cảm tính; (2) Mang tính lịch sử – xã hội; (3) Có tính mục đích cải tạo tự nhiên & xã hội.\n• 3 hình thức: (1) Sản xuất vật chất (sớm nhất, cơ bản nhất, quyết định nhất); (2) Chính trị – xã hội; (3) Thực nghiệm khoa học.' },
+  { id: 11, topicId: 4, front: '3 vai trò của thực tiễn đối với nhận thức (Trang 244–247)?', back: '1) Cơ sở, động lực của nhận thức (cung cấp tài liệu, đặt ra nhu cầu, rèn luyện giác quan, chế tạo công cụ).\n2) Mục đích của nhận thức (soi đường, chỉ đạo thực tiễn).\n3) Tiêu chuẩn của chân lý (vừa có tính tuyệt đối vừa có tính tương đối).' },
+  { id: 12, topicId: 4, front: 'Quán triệt nguyên tắc thực tiễn (Trang 247) đòi hỏi điều gì?', back: '• Gắn nhận thức với nhu cầu thực tiễn; tổng kết thực tiễn để phát triển lý luận.\n• Lấy thực tiễn làm tiêu chuẩn kiểm tra chân lý.\n• Khắc phục bệnh kinh nghiệm và bệnh giáo điều.' },
+  { id: 13, topicId: 5, front: 'Kết cấu của Cơ sở hạ tầng (CSHT) và Kiến trúc thượng tầng (KTTT) (Trang 277–279)?', back: '• CSHT: toàn bộ quan hệ sản xuất hợp thành cơ cấu kinh tế (QHSX thống trị chủ đạo, QHSX tàn dư, QHSX mầm mống).\n• KTTT: hệ thống hình thái ý thức xã hội (chính trị, pháp quyền, đạo đức…) và các thiết chế tương ứng (Nhà nước có quyền lực mạnh nhất).' },
+  { id: 14, topicId: 5, front: 'Nội dung quy luật biện chứng giữa CSHT và KTTT (Trang 279–287)?', back: '• CSHT quyết định nguồn gốc, cơ cấu, tính chất và sự biến đổi của KTTT.\n• KTTT tác động trở lại CSHT theo 2 chiều: phản ánh đúng quy luật kinh tế thì thúc đẩy, đi ngược quy luật thì kìm hãm (Nhà nước tác động mạnh nhất).\n• Ý nghĩa PPL: giải quyết đúng quan hệ kinh tế – chính trị, tránh duy vật tầm thường & chủ quan duy ý chí.' },
+  { id: 15, topicId: 6, front: 'Phân biệt khái niệm Dân tộc theo 2 nghĩa và định nghĩa khái quát (Trang 332–333)?', back: '• Nghĩa rộng (nation): quốc gia – dân tộc (Việt Nam, Anh, Pháp…).\n• Nghĩa hẹp (ethnie): cộng đồng tộc người trong một quốc gia (Kinh, Tày, Nùng, Mông…).\n• Định nghĩa: cộng đồng người ổn định trên cơ sở lãnh thổ, ngôn ngữ, kinh tế thống nhất, văn hóa–tâm lý–tính cách bền vững, một nhà nước và pháp luật thống nhất.' },
+  { id: 16, topicId: 6, front: '5 đặc trưng cơ bản của dân tộc (Trang 333–338) và đặc trưng nào cần chú ý đặc biệt?', back: '1) Ổn định trên lãnh thổ thống nhất.\n2) Thống nhất về ngôn ngữ.\n3) Thống nhất về kinh tế.\n4) Bền vững về văn hóa, tâm lý và tính cách (văn hóa là “bộ gen”, “căn cước” – có thể tách thành câu hỏi riêng).\n5) Có một nhà nước và pháp luật thống nhất.' },
+  { id: 17, topicId: 7, front: '3 đặc trưng cơ bản và các chức năng của Nhà nước (Trang 354–360)?', back: '• 3 đặc trưng: (1) Quản lý cư dân theo đơn vị hành chính – lãnh thổ; (2) Cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế; (3) Hệ thống thuế khóa nuôi bộ máy.\n• Chức năng: Thống trị chính trị (quyết định) & Chức năng xã hội; Đối nội (chủ yếu) & Đối ngoại.' },
+  { id: 18, topicId: 7, front: 'Điểm mới của Văn kiện Đại hội XIV (2026) về Nhà nước pháp quyền XHCN Việt Nam (Trang 366–371)?', back: '1) Nâng cao năng lực quản lý, quản trị quốc gia và kiến tạo phát triển.\n2) Quyền lực nhà nước thống nhất nhưng phân công rành mạch, phối hợp chặt chẽ, kiểm soát quyền lực giữa lập pháp, hành pháp, tư pháp dưới sự giám sát của Nhân dân.\n3) Cụ thể hóa cơ chế “Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ” đúng vai, đúng chức năng, đúng thẩm quyền.' },
+  { id: 19, topicId: 8, front: 'Khái niệm Tồn tại xã hội (TTXH) và Ý thức xã hội (YTXH) (Trang 385–387, 404)?', back: '• TTXH: toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất (phương thức sản xuất vật chất quyết định nhất; điều kiện tự nhiên–địa lý; dân số & mật độ dân số).\n• YTXH: mặt tinh thần của đời sống xã hội (gồm tâm lý xã hội và hệ tư tưởng xã hội).\n• TTXH quyết định YTXH, nhưng YTXH có tính độc lập tương đối.' },
+  { id: 20, topicId: 8, front: '5 biểu hiện tính độc lập tương đối của ý thức xã hội (Trang 404–410)?', back: '1) Thường lạc hậu hơn TTXH (3 nguyên nhân: TTXH đổi quá nhanh; sức mạnh thói quen/truyền thống; lợi ích giai cấp lạc hậu níu kéo).\n2) Có thể vượt trước TTXH (tư tưởng khoa học tiên tiến).\n3) Có tính kế thừa.\n4) Sự tác động qua lại giữa các hình thái YTXH (chính trị giữ vai trò chủ đạo).\n5) Tác động trở lại TTXH (tiến bộ thúc đẩy, lạc hậu kìm hãm).' }
 ];
 
 window.TRIET_ESSAY_CLOZE = [

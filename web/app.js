@@ -5,6 +5,7 @@
   const ALL_QUESTIONS = Array.isArray(window.TRIET_QUESTIONS) ? window.TRIET_QUESTIONS : [];
   const QUESTIONS_BY_ID = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
   const ESSAY_TOPICS = Array.isArray(window.TRIET_ESSAYS) ? window.TRIET_ESSAYS : [];
+  const ESSAY_NOTICE = window.TRIET_ESSAYS_NOTICE || null;
   const ESSAY_FLASHCARDS = Array.isArray(window.TRIET_ESSAY_FLASHCARDS) ? window.TRIET_ESSAY_FLASHCARDS : [];
   const ESSAY_CLOZE = Array.isArray(window.TRIET_ESSAY_CLOZE) ? window.TRIET_ESSAY_CLOZE : [];
   const ESSAY_QUIZ = Array.isArray(window.TRIET_ESSAY_QUIZ) ? window.TRIET_ESSAY_QUIZ : [];
@@ -1360,7 +1361,7 @@
       <div class="textbook-screen">
         ${textbookWavesSvg()}
         <div class="onboarding-wrap">
-          <div class="ribbon-tag">GIÁO TRÌNH CHUẨN • LẦN ĐẦU ĐĂNG NHẬP</div>
+          <div class="ribbon-tag">GIÁO TRÌNH CHUẨN • THÔNG TIN</div>
           <h1 class="h-display" style="font-size:28px;color:var(--title-red);text-align:center;margin:4px 0;">Triết học Mác - Lênin</h1>
           <p style="margin:0;color:var(--on-surface-muted);font-size:14px;text-align:center;">
             Nhập thông tin cá nhân để cá nhân hóa lộ trình ôn tập của bạn
@@ -1393,13 +1394,12 @@
             </div>
 
             <div class="field-group">
-              <label class="field-label" for="ob-class">Lớp *</label>
+              <label class="field-label" for="ob-class">Lớp</label>
               <input id="ob-class" class="input-box" type="text" placeholder="VD: DH11TT03A" value="${escapeHtml(p.className)}" />
-              <div class="field-error-text" id="ob-class-err" style="display:none;">Vui lòng nhập lớp của bạn</div>
             </div>
 
             <button type="submit" class="btn btn-crimson" style="width:100%;height:52px;font-size:15px;">
-              Lưu thông tin &amp; Vào ứng dụng ${svgIcon('arrowRight', 18)}
+              Lưu thông tin &amp; Truy cập website ${svgIcon('arrowRight', 18)}
             </button>
 
             <div class="local-privacy-note">
@@ -1447,22 +1447,11 @@
                 Xin chào, ${escapeHtml(p.fullName)}
               </div>
               <div style="font-size:12.5px;color:var(--on-surface-muted);">
-                ${escapeHtml(p.faculty)} • ${escapeHtml(p.className)}
+                ${escapeHtml(p.faculty)}${p.className ? ` • ${escapeHtml(p.className)}` : ''}
               </div>
             </div>
           </div>
         ` : ''}
-
-        <!-- Daily Ho Chi Minh Quote -->
-        <div class="quote-card">
-          <div>
-            <span class="pill" style="background:var(--crimson);color:#FFFFFF;">
-              <span style="color:var(--gold);display:inline-flex;">${svgIcon('quote', 14)}</span>
-              LỜI BÁC DẠY MỖI NGÀY
-            </span>
-          </div>
-          <p class="quote-text">${escapeHtml(getDailyQuote())}</p>
-        </div>
 
         <!-- Textbook Hero Banner -->
         <div class="hero-banner">
@@ -1492,9 +1481,9 @@
           </div>
         </div>
 
-        <!-- Section Header: Đấu trường ôn luyện -->
+        <!-- Section Header: Ôn luyện 300 câu trắc nghiệm -->
         <div class="section-header-row">
-          <h2 class="h-title" style="font-size:21px;">Đấu trường ôn luyện</h2>
+          <h2 class="h-title" style="font-size:21px;">Ôn luyện 300 câu trắc nghiệm</h2>
           <div style="display:flex;align-items:center;gap:8px;">
             <span class="pill" style="background:var(--primary-container);color:var(--on-primary-container);">
               ${stats.totalQuestions} câu chuẩn
@@ -1911,7 +1900,9 @@
   function formatEssayBulletHtml(bullet) {
     const raw = String(bullet || '');
     const isPlus = raw.startsWith('+ ');
-    const escaped = escapeHtml(raw).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    const escaped = escapeHtml(raw)
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/_(.+?)_/g, '<em>$1</em>');
     if (isPlus) {
       return `<div style="padding-left:14px;font-size:13px;line-height:1.55;">${escaped}</div>`;
     }
@@ -1924,6 +1915,21 @@
     const overallPct = totalTopics > 0 ? Math.round((masteredCount * 100) / totalTopics) : 0;
 
     return `
+      ${ESSAY_NOTICE ? `
+        <div class="card" style="background:linear-gradient(135deg, rgba(46,20,112,0.06), rgba(217,139,0,0.08));border-color:rgba(46,20,112,0.22);display:flex;flex-direction:column;gap:10px;">
+          <div style="text-align:center;">
+            <div class="h-title" style="font-size:15px;color:var(--primary);">${escapeHtml(ESSAY_NOTICE.heading)}</div>
+            <div style="font-size:12.5px;font-weight:700;color:var(--crimson);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.semester)}</div>
+          </div>
+          <div style="border-top:1px solid rgba(185,166,219,0.35);padding-top:10px;display:flex;flex-direction:column;gap:6px;">
+            <div style="font-weight:800;font-size:13.5px;color:var(--crimson);">${escapeHtml(ESSAY_NOTICE.noticeTitle)}</div>
+            ${ESSAY_NOTICE.noticeLines.map((line) => `
+              <div style="font-size:13px;line-height:1.55;">${escapeHtml(line)}</div>
+            `).join('')}
+          </div>
+        </div>
+      ` : ''}
+
       <div class="card" style="display:flex;align-items:center;gap:16px;">
         ${renderMasteryRingSvg(
           overallPct / 100,
@@ -1936,7 +1942,7 @@
         <div style="flex:1;min-width:0;">
           <div class="h-title" style="font-size:16px;">Tiến độ hoàn thành</div>
           <div style="font-size:12.5px;color:var(--on-surface-muted);margin-top:4px;line-height:1.45;">
-            Đã hoàn thành <strong>${masteredCount}/${totalTopics}</strong> câu tự luận trọng tâm (${overallPct}%)
+            Đã hoàn thành <strong>${masteredCount}/${totalTopics}</strong> vấn đề trọng tâm (${overallPct}%)
           </div>
         </div>
       </div>
@@ -1970,6 +1976,11 @@
 
             ${expanded ? `
               <div style="border-top:1px solid rgba(185,166,219,0.28);padding-top:12px;display:flex;flex-direction:column;gap:12px;">
+                ${t.ref ? `
+                  <div style="font-size:12.5px;font-weight:700;color:var(--primary);padding:8px 12px;border-radius:10px;background:rgba(46,20,112,0.06);">
+                    ${escapeHtml(t.ref)}
+                  </div>
+                ` : ''}
                 ${t.sections.map((sec) => `
                   <div style="padding:10px 12px;border-radius:12px;background:var(--surface-variant);display:flex;flex-direction:column;gap:6px;">
                     <div style="font-weight:800;font-size:13.5px;color:var(--primary);">${escapeHtml(sec.heading)}</div>
@@ -1977,7 +1988,7 @@
                   </div>
                 `).join('')}
                 <button class="btn ${isMastered ? 'btn-outline' : 'btn-primary'} essay-toggle-master-btn" data-topic-id="${t.id}" style="width:100%;">
-                  ${isMastered ? 'Bỏ đánh dấu đã hoàn thành' : 'Đánh dấu đã hoàn thành câu này'}
+                  ${isMastered ? 'Bỏ đánh dấu đã hoàn thành' : 'Đánh dấu đã hoàn thành vấn đề này'}
                 </button>
               </div>
             ` : ''}
@@ -2552,7 +2563,7 @@
         <button class="chip essay-fc-topic-chip ${ui.essayFlashTopicId === 0 ? 'selected' : ''}" data-topic="0">Tất cả (${ESSAY_FLASHCARDS.length})</button>
         ${ESSAY_TOPICS.map((t) => `
           <button class="chip essay-fc-topic-chip ${ui.essayFlashTopicId === t.id ? 'selected' : ''}" data-topic="${t.id}">
-            Câu ${t.id}
+            Vấn đề ${t.id}
           </button>
         `).join('')}
       </div>
@@ -2575,7 +2586,7 @@
               <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;">
                 <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;">
                   <span style="font-weight:700;color:var(--emerald-dark);">Đã nhớ: <span class="mono">${remCount}/${totalFc}</span> thẻ</span>
-                  <span class="mono" style="font-weight:700;color:var(--primary);">Thẻ ${safeIdx + 1}/${cards.length} (Câu ${card.topicId})</span>
+                  <span class="mono" style="font-weight:700;color:var(--primary);">Thẻ ${safeIdx + 1}/${cards.length} (Vấn đề ${card.topicId})</span>
                 </div>
                 <div class="progress-track" style="height:8px;">
                   <div class="progress-fill" style="width:${cardPct}%;background:var(--primary);"></div>
@@ -2939,7 +2950,7 @@
       ui.essayMode = 'outline';
     }
     const modes = [
-      { id: 'outline', label: 'Đề cương 8 câu' },
+      { id: 'outline', label: 'Ôn tập 8 vấn đề' },
       { id: 'flashcard', label: 'Thẻ ghi nhớ' }
     ];
 
@@ -2953,7 +2964,7 @@
           <div>
             <h2 class="h-title" style="font-size:24px;">Ôn luyện Tự luận</h2>
             <div style="font-size:12.5px;color:var(--on-surface-muted);margin-top:2px;">
-              8 câu trọng tâm chuẩn hóa theo Giáo trình Triết học Mác – Lênin (Năm 2026)
+              8 vấn đề trọng tâm theo Khung hướng dẫn ôn tập (Năm học 2026 – 2027)
             </div>
           </div>
         </div>
@@ -3326,7 +3337,7 @@
             </select>
           </div>
           <div class="field-group">
-            <label class="field-label" for="set-class">Lớp *</label>
+            <label class="field-label" for="set-class">Lớp</label>
             <input id="set-class" class="input-box" type="text" placeholder="VD: DH11TT03A" value="${escapeHtml(p.className)}" />
           </div>
           <button class="btn btn-primary" id="btn-save-profile" style="width:100%;">Lưu thông tin cá nhân</button>
@@ -3440,18 +3451,14 @@
         </div>
 
         <!-- Footer -->
-        <div class="card" style="text-align:center;background:var(--surface-variant);display:flex;flex-direction:column;gap:6px;align-items:center;">
-          <div style="font-weight:800;font-size:13.5px;color:var(--primary);">Phiên bản ứng dụng: 2.8.0</div>
-          <div style="font-size:12.5px;font-weight:600;">Ứng dụng nội bộ được phát triển bởi:</div>
-          <div style="display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--on-surface-muted);">
-            <span>Phiên bản Android:</span>
-            <a href="https://www.facebook.com/longstars2k7" target="_blank" rel="noopener noreferrer" style="padding:2px 8px;border-radius:8px;background:rgba(46,20,112,0.12);color:var(--primary);font-weight:700;text-decoration:none;">@longpn</a>
+        <div class="card" style="text-align:center;background:var(--surface-variant);display:flex;flex-direction:column;gap:8px;align-items:center;">
+          <div style="font-weight:800;font-size:13.5px;color:var(--primary);">Phiên bản website: 3.0.0</div>
+          <div style="font-size:12.5px;line-height:1.5;">
+            <strong>Giảng viên hướng dẫn ôn tập:</strong> Vũ Thị Thanh Thanh - Giảng viên học phần Triết học Mác - Lênin, Khoa Khoa học cơ bản, Trường Đại học Hạ Long
           </div>
-          <div style="display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--on-surface-muted);">
-            <span>Phiên bản iOS:</span>
-            <a href="https://www.facebook.com/vudatz" target="_blank" rel="noopener noreferrer" style="padding:2px 8px;border-radius:8px;background:rgba(46,20,112,0.12);color:var(--primary);font-weight:700;text-decoration:none;">@vudatz</a>
+          <div style="font-size:12.5px;line-height:1.5;">
+            <strong>Thiết kế web Ôn tập thi cuối kì:</strong> Vũ Ngọc Thành Đạt, Phùng Ngọc Long - Sinh viên lớp DH11TT03A, Khoa Công nghệ thông tin, Trường Đại học Hạ Long
           </div>
-          <div style="font-size:12px;color:var(--on-surface-muted);">Khoa Công nghệ thông tin - Trường Đại học Hạ Long</div>
         </div>
       </div>
     `;
@@ -3777,7 +3784,7 @@
   // MAIN RENDER & EVENT BINDING
   // =========================================================================
   const NAV_ITEMS = [
-    { id: 'home', label: 'Ôn luyện', icon: 'home' },
+    { id: 'home', label: 'Trắc nghiệm', icon: 'home' },
     { id: 'essay', label: 'Tự luận', icon: 'essay' },
     { id: 'stats', label: 'Tiến độ', icon: 'stats' },
     { id: 'settings', label: 'Cài đặt', icon: 'settings' }
@@ -3881,14 +3888,8 @@
         if (facultyErrEl) facultyErrEl.style.display = 'none';
       }
 
-      if (!classVal) {
-        classInput?.classList.add('error');
-        if (classErrEl) classErrEl.style.display = 'block';
-        hasError = true;
-      } else {
-        classInput?.classList.remove('error');
-        if (classErrEl) classErrEl.style.display = 'none';
-      }
+      classInput?.classList.remove('error');
+      if (classErrEl) classErrEl.style.display = 'none';
 
       if (hasError) return;
       store.profile.fullName = val;
@@ -4534,8 +4535,8 @@
       const name = (document.getElementById('set-name')?.value || '').trim();
       const facultyVal = (document.getElementById('set-faculty')?.value || '').trim();
       const classVal = (document.getElementById('set-class')?.value || '').trim();
-      if (!name || !facultyVal || !classVal) {
-        showToast('Vui lòng nhập đầy đủ Họ tên, Khoa/Bộ môn và Lớp');
+      if (!name || !facultyVal) {
+        showToast('Vui lòng nhập đầy đủ Họ tên và Khoa/Bộ môn');
         return;
       }
       store.profile.fullName = name;
