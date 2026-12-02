@@ -3461,27 +3461,39 @@
             </span>
           </div>
 
-          <div class="featured-inner-card" style="border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
-            <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--crimson);">
-              Giảng viên hướng dẫn ôn tập
-            </div>
-            <div style="font-size:14px;font-weight:800;color:var(--on-surface);">
-              Vũ Thị Thanh Thanh
-            </div>
-            <div style="font-size:12.5px;color:var(--on-surface-muted);line-height:1.45;">
-              Giảng viên học phần Triết học Mác - Lênin • Khoa Khoa học cơ bản, Trường Đại học Hạ Long
+          <div class="featured-inner-card" style="border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px;">
+            <img src="assets/credits/lecturer-thanh.jpg?v=3.0.5" alt="Vũ Thị Thanh Thanh" style="width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center 22%;border:2px solid var(--crimson);flex-shrink:0;box-shadow:0 2px 8px rgba(158,20,20,0.18);" />
+            <div style="display:flex;flex-direction:column;gap:3px;min-width:0;">
+              <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--crimson);">
+                Giảng viên hướng dẫn ôn tập
+              </div>
+              <div style="font-size:14.5px;font-weight:800;color:var(--on-surface);">
+                Vũ Thị Thanh Thanh
+              </div>
+              <div style="font-size:12.5px;color:var(--on-surface-muted);line-height:1.45;">
+                Giảng viên học phần Triết học Mác - Lênin • Khoa Khoa học cơ bản, Trường Đại học Hạ Long
+              </div>
             </div>
           </div>
 
-          <div class="featured-inner-card" style="border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
-            <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--primary);">
-              Thiết kế web Ôn tập thi cuối kì
+          <div class="featured-inner-card" style="border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;">
+            <div>
+              <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--primary);">
+                Thiết kế web Ôn tập thi cuối kì
+              </div>
+              <div style="font-size:12.5px;color:var(--on-surface-muted);line-height:1.45;margin-top:2px;">
+                Sinh viên lớp DH11TT03A • Khoa Công nghệ thông tin, Trường Đại học Hạ Long
+              </div>
             </div>
-            <div style="font-size:14px;font-weight:800;color:var(--on-surface);">
-              Vũ Ngọc Thành Đạt, Phùng Ngọc Long
-            </div>
-            <div style="font-size:12.5px;color:var(--on-surface-muted);line-height:1.45;">
-              Sinh viên lớp DH11TT03A • Khoa Công nghệ thông tin, Trường Đại học Hạ Long
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;">
+              <div style="display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:rgba(46,20,112,0.05);border:1px solid rgba(185,166,219,0.4);">
+                <img src="assets/credits/dev-dat.jpg?v=3.0.5" alt="Vũ Ngọc Thành Đạt" style="width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:center 28%;border:2px solid var(--primary);flex-shrink:0;" />
+                <div style="font-size:13.5px;font-weight:800;color:var(--on-surface);line-height:1.3;">Vũ Ngọc Thành Đạt</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:rgba(46,20,112,0.05);border:1px solid rgba(185,166,219,0.4);">
+                <img src="assets/credits/dev-long.jpg?v=3.0.5" alt="Phùng Ngọc Long" style="width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:center 22%;border:2px solid var(--primary);flex-shrink:0;" />
+                <div style="font-size:13.5px;font-weight:800;color:var(--on-surface);line-height:1.3;">Phùng Ngọc Long</div>
+              </div>
             </div>
           </div>
         </div>
