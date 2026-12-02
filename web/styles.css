@@ -636,14 +636,25 @@ body[data-theme="dark"] .featured-practice-card {
 .featured-info-card {
   border-radius: 22px;
   padding: 16px;
-  border: 2px solid var(--indigo);
+  border: 1.5px solid var(--outline);
   background: linear-gradient(135deg, #EDE6FA 0%, #FFFFFF 55%, #E7DDF6 100%);
   box-shadow: var(--shadow-md);
 }
 
 body[data-theme="dark"] .featured-info-card {
   background: linear-gradient(135deg, #331B73 0%, #1F114A 100%);
-  border-color: rgba(185, 166, 219, 0.7);
+  border-color: rgba(185, 166, 219, 0.35);
+}
+
+.featured-inner-card {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAF8FF 60%, #F3EEFC 100%);
+  border: 1px solid rgba(185, 166, 219, 0.55);
+  box-shadow: 0 2px 8px rgba(46, 20, 112, 0.05);
+}
+
+body[data-theme="dark"] .featured-inner-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border-color: rgba(185, 166, 219, 0.25);
 }
 
 .mode-grid-2 {

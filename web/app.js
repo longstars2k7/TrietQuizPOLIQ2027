@@ -1923,7 +1923,7 @@
             ${ESSAY_NOTICE.lecturer ? `<div style="font-size:12.5px;font-weight:700;color:var(--on-surface);margin-top:4px;">${escapeHtml(ESSAY_NOTICE.lecturer)}</div>` : ''}
             ${ESSAY_NOTICE.department ? `<div style="font-size:12px;color:var(--on-surface-muted);margin-top:2px;">${escapeHtml(ESSAY_NOTICE.department)}</div>` : ''}
           </div>
-          <div style="padding:12px 14px;border-radius:12px;background:var(--surface-variant);display:flex;flex-direction:column;gap:6px;">
+          <div class="featured-inner-card" style="padding:12px 14px;border-radius:12px;display:flex;flex-direction:column;gap:6px;">
             <div style="font-weight:800;font-size:13.5px;color:var(--crimson);">${escapeHtml(ESSAY_NOTICE.noticeTitle || '')}</div>
             ${(ESSAY_NOTICE.noticeItems || []).map((line) => formatEssayBulletHtml(line)).join('')}
           </div>
@@ -3461,7 +3461,7 @@
             </span>
           </div>
 
-          <div style="background:var(--surface-variant);border:1px solid var(--outline);border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
+          <div class="featured-inner-card" style="border-left:4px solid var(--crimson);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
             <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--crimson);">
               Giảng viên hướng dẫn ôn tập
             </div>
@@ -3473,7 +3473,7 @@
             </div>
           </div>
 
-          <div style="background:var(--surface-variant);border:1px solid var(--outline);border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
+          <div class="featured-inner-card" style="border-left:4px solid var(--primary);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;">
             <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.3px;color:var(--primary);">
               Thiết kế web Ôn tập thi cuối kì
             </div>
