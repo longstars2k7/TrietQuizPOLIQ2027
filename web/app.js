@@ -3445,9 +3445,9 @@
           <button class="btn btn-danger-outline" id="btn-reset-progress" style="width:100%;">
             Đặt lại toàn bộ tiến độ ôn tập
           </button>
-          <a href="https://m.me/vudatz" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="btn-feedback-bug" style="width:100%;text-decoration:none;">
+          <button type="button" class="btn btn-outline" id="btn-feedback-bug" style="width:100%;">
             Góp ý &amp; Báo lỗi
-          </a>
+          </button>
         </div>
 
         <!-- Footer -->
@@ -4615,6 +4615,26 @@
         store.settings.themeMode = Number(btn.dataset.themeMode);
         saveStore();
         render();
+      });
+    });
+
+    document.getElementById('btn-feedback-bug')?.addEventListener('click', () => {
+      openModal(`
+        <h3 class="h-title" style="font-size:19px;color:var(--primary);">Lưu ý trước khi Góp ý &amp; Báo lỗi</h3>
+        <div style="background:var(--surface-variant);border:1px solid var(--outline);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;font-size:13.5px;line-height:1.5;color:var(--on-surface);">
+          <div>• Chỉ tiếp nhận <strong>góp ý cải thiện website</strong> và <strong>báo lỗi</strong> trong quá trình sử dụng.</div>
+          <div>• <strong>Không</strong> góp ý hay nhắn tin nhằm mục đích <strong>xin đáp án câu hỏi</strong>.</div>
+          <div>• Vui lòng <strong>tôn trọng quy tắc ứng xử trên mạng xã hội</strong>, giao tiếp văn minh, lịch sự.</div>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:4px;">
+          <button type="button" class="btn btn-outline" id="m-fb-cancel">Đóng</button>
+          <a href="https://m.me/vudatz" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="m-fb-agree" style="text-decoration:none;">Tôi đã đọc và đồng ý</a>
+        </div>
+      `, () => {
+        document.getElementById('m-fb-cancel').onclick = closeModal;
+        document.getElementById('m-fb-agree').onclick = () => {
+          closeModal();
+        };
       });
     });
 
